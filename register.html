@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuthFlow Pro | Register</title>
+
+    <link rel="stylesheet" href="auth.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Left Panel -->
+        <div class="left-panel">
+
+            <div class="brand">
+                <h1>AuthFlow Pro</h1>
+                <p>
+                    Create your account and start your secure journey with AuthFlow Pro.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Right Panel -->
+        <div class="right-panel">
+
+            <form id="registerForm" class="login-card">
+
+                <h2>Create Account 🚀</h2>
+
+                <p class="subtitle">
+                    Register to continue
+                </p>
+
+                <!-- Name -->
+                <div class="input-box">
+                    <label>Full Name</label>
+
+                    <div class="input-field">
+                        <i class="fa-solid fa-user"></i>
+
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div class="input-box">
+                    <label>Email</label>
+
+                    <div class="input-field">
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                </div>
+
+                <!-- Password -->
+                <div class="input-box">
+                    <label>Password</label>
+
+                    <div class="input-field">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input type="password" id="password" placeholder="Create password" required>
+
+                    </div>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="input-box">
+                    <label>Confirm Password</label>
+
+                    <div class="input-field">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+                    </div>
+                </div>
+
+                <button type="submit">
+                    Create Account
+                </button>
+
+                <p class="register">
+                    Already have an account?
+                    <a href="index.html">Login</a>
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="register.js"></script>
+
+</body>
+
+</html>

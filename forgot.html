@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot Password | AuthFlow Pro</title>
+
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left-panel">
+            <h1>AuthFlow Pro</h1>
+            <p>Reset your password securely using Firebase Authentication.</p>
+        </div>
+
+        <div class="right-panel">
+
+            <form id="forgotForm">
+
+                <h2>Forgot Password</h2>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <button type="submit">
+                    Send Reset Link
+                </button>
+
+                <p>
+                    Remember your password?
+                    <a href="index.html">Login</a>
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="forgot.js"></script>
+
+</body>
+</html>

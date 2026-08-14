@@ -1,1 +1,141 @@
- 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuthFlow Pro | Login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="auth.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Left Section -->
+        <div class="left-panel">
+
+            <div class="brand">
+                <h1>AuthFlow Pro</h1>
+                <p>
+                   System built with
+                    HTML, CSS, JavaScript & Firebase.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Right Section -->
+        <div class="right-panel">
+
+            <form id="loginForm" class="login-card">
+
+                <h2>Welcome Back 👋</h2>
+
+                <p class="subtitle">
+                    Login to continue
+                </p>
+
+                <!-- Email -->
+                <div class="input-box">
+
+                    <label>Email</label>
+
+                    <div class="input-field">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input type="email" id="email" placeholder="Enter your email" required>
+
+                    </div>
+
+                </div>
+
+                <!-- Password -->
+                <div class="input-box">
+
+                    <label>Password</label>
+
+                    <div class="input-field">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input type="password" id="password" placeholder="Enter your password" required>
+
+                        <i class="fa-solid fa-eye" id="togglePassword">
+                        </i>
+
+                    </div>
+
+                </div>
+
+                <!-- Remember -->
+                <div class="options">
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Remember me
+
+                    </label>
+
+                    <a href="forgot.html">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+                <!-- Login -->
+                <button type="submit">
+
+                    Login
+
+                </button>
+
+                <!-- Divider -->
+                <div class="divider">
+
+                    <span>OR</span>
+
+                </div>
+
+                <!-- Google Button (Future) -->
+               <button type="button" id="googleBtn" class="google-btn">
+
+    <i class="fa-brands fa-google"></i>
+
+    Continue with Google
+
+</button>
+
+                <!-- Register -->
+                <p class="register">
+
+                    Don't have an account?
+
+                    <a href="register.html">
+
+                        Create Account
+
+                    </a>
+
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="login.js"></script>
+    <script type="module" src="auth.js"></script>
+
+</body>
+
+</html>
