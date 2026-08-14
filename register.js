@@ -1,16 +1,11 @@
 // Firebase Imports
-import { auth, db } from "./firebase-config.js";
-
+import { auth } from "./firebase-config.js";
 import {
     createUserWithEmailAndPassword,
     updateProfile
 } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
 
-import {
-    doc,
-    setDoc,
-    serverTimestamp
-} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
 
 // Form
 const registerForm = document.getElementById("registerForm");
@@ -42,40 +37,29 @@ registerForm.addEventListener("submit", async (e) => {
 
     try {
 
-        // Create User
-        const userCredential = await createUserWithEmailAndPassword(
-            auth,
-            email,
-            password
-        );
+    // Create User
+    const userCredential = await createUserWithEmailAndPassword(
+        auth,
+        email,
+        password
+    );
 
-        const user = userCredential.user;
+    const user = userCredential.user;
 
-        // Update Display Name
-        await updateProfile(user, {
-            displayName: name
-        });
+    // Update Display Name
+    await updateProfile(user, {
+        displayName: name
+    });
 
-        // Save User in Firestore
-        await setDoc(doc(db, "users", user.uid), {
+    alert("Account Created Successfully ✅");
 
-            uid: user.uid,
-            name: name,
-            email: email,
-            createdAt: serverTimestamp()
+    window.location.href = "index.html";
 
-        });
+} catch (error) {
 
-        alert("Account Created Successfully ✅");
+    alert(error.message);
 
-        window.location.href = "index.html";
+    console.error(error);
 
-    } catch (error) {
-
-        alert(error.message);
-
-        console.error(error);
-
-    }
-
+}
 });
